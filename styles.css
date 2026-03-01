@@ -1,0 +1,10 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#f4f6f9;color:#333}
+.hero{
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),#0a3d62;
+height:100vh;display:flex;align-items:center;justify-content:center;
+text-align:center;color:#fff;padding:20px}
+.hero h1{font-size:2.5rem}
+.hero h2{margin:15px 0;font-weight:400}
+.btn-primary{background:#25D366;color:#fff;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:600}
+footer{text-align:center;padding:20px;background:#111;color:#aaa}
